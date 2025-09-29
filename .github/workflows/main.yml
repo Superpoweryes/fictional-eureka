@@ -1,0 +1,14 @@
+name: Print Numbers 1-50
+
+on:
+  workflow_dispatch:
+
+jobs:
+  print-numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print numbers 1 to 50
+        run: |
+          for i in {1..50}; do
+            echo $i
+          done
